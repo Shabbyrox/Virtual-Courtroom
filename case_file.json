@@ -1,0 +1,126 @@
+{
+  "case_title": "State vs Rahul Sharma",
+  "case_number": "CR-2025/0457",
+  "dates": {
+    "filing_date": "2025-08-01",
+    "trial_date": "2025-08-15"
+  },
+  "court": "District Court, Mumbai",
+  "parties": {
+    "prosecution": "State of Maharashtra",
+    "defense": "Rahul Sharma",
+    "judge": "Hon'ble Justice Meera Joshi"
+  },
+  "case_summary": "On July 28, 2025, Rahul Sharma is accused of unlawfully entering a private residence located at 123, Marine Drive, Mumbai, and stealing valuable electronic items including a laptop and a smartphone. The theft was reported by the homeowner, Mr. Sanjay Verma, who claimed the accused was seen near the premises at the time of the incident.",
+  "charges": [
+    {
+      "section": "IPC 379",
+      "description": "Theft"
+    }
+  ],
+  "evidence": [
+    "CCTV footage showing a person resembling Rahul Sharma near the crime scene on July 28, 2025, at 9:30 PM",
+    "Fingerprint analysis matching Rahul Sharma’s prints on the window used for entry",
+    "Testimony from the victim, Mr. Sanjay Verma",
+    "Recovery of the stolen laptop and smartphone from Rahul Sharma’s residence during a police raid on July 29, 2025"
+  ],
+  "witnesses": {
+    "prosecution": [
+      {
+        "name": "Mr. Sanjay Verma",
+        "role": "Victim",
+        "testimony": "I saw the accused near my house on the evening of July 28, 2025. I identified him as Rahul Sharma, whom I had seen in the neighborhood before.",
+        "cross_examination": [
+          {
+            "question": "How certain are you that it was Rahul Sharma you saw?",
+            "answer": "I am quite certain. I have known him from around the area for over a year."
+          },
+          {
+            "question": "Was the lighting sufficient to clearly identify the accused?",
+            "answer": "It was dusk but still enough to recognize his face."
+          }
+        ]
+      },
+      {
+        "name": "Police Officer Ramesh Patil",
+        "role": "Investigating Officer",
+        "testimony": "We recovered the stolen laptop and smartphone from Rahul Sharma's residence during the raid on July 29, 2025.",
+        "cross_examination": [
+          {
+            "question": "Was a proper search warrant obtained before the raid?",
+            "answer": "Yes, the warrant was issued by the district magistrate."
+          },
+          {
+            "question": "Were the recovered items properly logged and sealed?",
+            "answer": "Yes, all items were documented and sealed according to protocol."
+          }
+        ]
+      },
+      {
+        "name": "Dr. Anjali Mehta",
+        "role": "Forensic Expert",
+        "testimony": "The fingerprint analysis confirms that the prints on the window used for entry match those of Rahul Sharma.",
+        "cross_examination": [
+          {
+            "question": "Could the fingerprints have been left there at some other time?",
+            "answer": "While possible, the window was recently cleaned and tested after the reported theft."
+          },
+          {
+            "question": "What is the error margin for this fingerprint analysis?",
+            "answer": "The margin of error is less than 1% with the methods used."
+          }
+        ]
+      }
+    ],
+    "defense": [
+      {
+        "name": "Rahul Sharma",
+        "role": "Accused",
+        "testimony": "I deny entering the victim’s house or stealing any items. On the night of July 28, I was attending a party with friends.",
+        "cross_examination": [
+          {
+            "question": "Can you name the friends who were with you at the party?",
+            "answer": "Yes, Amit Desai was with me."
+          },
+          {
+            "question": "Did anyone see you leave the party during the time of the theft?",
+            "answer": "No, I stayed there the entire evening."
+          }
+        ]
+      },
+      {
+        "name": "Amit Desai",
+        "role": "Friend",
+        "testimony": "I was with Rahul Sharma at a party on the night of July 28. He did not leave the party at any point during the evening.",
+        "cross_examination": [
+          {
+            "question": "How well do you know Rahul Sharma?",
+            "answer": "We have been friends for 5 years."
+          },
+          {
+            "question": "Did you notice anyone leaving the party around the time of the theft?",
+            "answer": "No, no one left during that time."
+          }
+        ]
+      }
+    ]
+  },
+  "legal_arguments": {
+    "prosecution": [
+      "The CCTV footage and fingerprint evidence conclusively link Rahul Sharma to the crime scene.",
+      "The victim’s eyewitness testimony identifies the accused near the premises.",
+      "Recovered stolen items were found in the accused’s residence shortly after the theft."
+    ],
+    "defense": [
+      "The CCTV footage quality is poor and cannot conclusively identify the accused.",
+      "Fingerprints could have been transferred innocently and do not prove guilt.",
+      "The accused has a credible alibi supported by a reliable witness."
+    ]
+  },
+  "procedural_history": [
+    "Case registered on August 1, 2025.",
+    "Preliminary hearing held on August 5, 2025.",
+    "Trial scheduled for August 15, 2025."
+  ],
+  "verdict": "To be decided by the AI Judge based on simulation arguments."
+}

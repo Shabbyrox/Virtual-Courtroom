@@ -1,0 +1,141 @@
+{
+    "case_title": "People vs. Diana Rodriguez",
+    "case_number": "CR-2024-003", 
+    "case_type": "Driving Under the Influence",
+    "jurisdiction": "Municipal Court of Seattle",
+    "date_filed": "2024-02-08",
+    "charges": [
+        {
+            "charge": "Driving Under the Influence",
+            "statute": "RCW 46.61.502",
+            "description": "Operating a motor vehicle while under the influence of alcohol"
+        },
+        {
+            "charge": "Reckless Driving",
+            "statute": "RCW 46.61.5249", 
+            "description": "Driving in a manner that exhibits a disregard for safety"
+        }
+    ],
+    "parties": {
+        "defendant": {
+            "name": "Diana Rodriguez",
+            "age": 34,
+            "occupation": "Marketing Manager",
+            "prior_record": "Clean driving record, no prior DUI convictions",
+            "address": "2890 Broadway Ave, Seattle, WA"
+        },
+        "prosecution": {
+            "attorney": "City Attorney James Park",
+            "office": "Seattle City Attorney's Office"
+        },
+        "defense": {
+            "attorney": "Private Attorney Rebecca Walsh",
+            "office": "Walsh & Associates DUI Defense"
+        }
+    },
+    "case_summary": "On January 25, 2024, at approximately 11:45 PM, defendant Diana Rodriguez was pulled over by Seattle Police after allegedly swerving between lanes on Interstate 5. Officer conducted field sobriety tests and administered breathalyzer, which showed BAC of 0.12%. Defendant claims she had only two glasses of wine with dinner and was distracted by her phone, not impaired.",
+    "evidence": {
+        "physical_evidence": [
+            "Breathalyzer reading of 0.12% BAC at 12:05 AM",
+            "Blood test taken at hospital showing 0.10% BAC at 1:30 AM", 
+            "Dash cam footage of vehicle swerving",
+            "Field sobriety test video showing impaired balance and coordination"
+        ],
+        "witness_testimony": [
+            "Arresting officer observed bloodshot eyes, slurred speech, alcohol odor",
+            "Restaurant server remembers defendant having 'several drinks' with dinner",
+            "Defendant's friend confirms they shared a bottle of wine at dinner"
+        ],
+        "documents": [
+            "Police arrest report with detailed observations",
+            "Breathalyzer calibration records",
+            "Hospital blood test results",
+            "Restaurant receipt showing alcohol purchases"
+        ]
+    },
+    "timeline": [
+        {
+            "date": "2024-01-25",
+            "time": "08:00 PM",
+            "event": "Defendant has dinner with friend at Italian restaurant downtown"
+        },
+        {
+            "date": "2024-01-25",
+            "time": "10:30 PM", 
+            "event": "Defendant leaves restaurant and begins driving home"
+        },
+        {
+            "date": "2024-01-25",
+            "time": "11:45 PM",
+            "event": "Police officer observes erratic driving and initiates traffic stop"
+        },
+        {
+            "date": "2024-01-26",
+            "time": "12:05 AM",
+            "event": "Breathalyzer test administered, shows 0.12% BAC"
+        },
+        {
+            "date": "2024-01-26",
+            "time": "01:30 AM",
+            "event": "Blood test taken at hospital shows 0.10% BAC"
+        }
+    ],
+    "prosecution_arguments": [
+        "BAC readings clearly exceed legal limit of 0.08%",
+        "Officer's observations of impairment were clear and documented",
+        "Field sobriety tests demonstrate impaired motor function",
+        "Dash cam footage shows dangerous driving behavior"
+    ],
+    "defense_arguments": [
+        "BAC readings may be inaccurate due to equipment calibration issues",
+        "Time gap between driving and testing affects accuracy",
+        "Defendant's 'swerving' was due to distraction by phone GPS, not impairment",
+        "No accidents or property damage occurred",
+        "Defendant was cooperative and polite during arrest"
+    ],
+    "witnesses": {
+        "prosecution_witnesses": [
+            {
+                "name": "Officer Mark Stevens",
+                "role": "Arresting Officer",
+                "testimony": "Will testify about traffic stop, field sobriety tests, and observations of impairment"
+            },
+            {
+                "name": "Tony Martinez",
+                "role": "Restaurant Server",
+                "testimony": "Served defendant alcohol and observed her consuming multiple drinks"
+            },
+            {
+                "name": "Nurse Patricia Young",
+                "role": "Hospital Staff",
+                "testimony": "Drew blood sample and can testify to chain of custody"
+            }
+        ],
+        "defense_witnesses": [
+            {
+                "name": "Jennifer Kim",
+                "role": "Defendant's Friend",
+                "testimony": "Was at dinner with defendant, will testify about actual alcohol consumption"
+            },
+            {
+                "name": "Dr. Robert Chen",
+                "role": "Forensic Toxicologist", 
+                "testimony": "Expert witness to challenge accuracy of BAC testing and retrograde extrapolation"
+            }
+        ]
+    },
+    "legal_issues": [
+        "Accuracy and reliability of breathalyzer equipment",
+        "Chain of custody for blood sample",
+        "Retrograde extrapolation of BAC at time of driving",
+        "Fourth Amendment issues regarding traffic stop justification"
+    ],
+    "potential_sentences": {
+        "if_convicted": "90 days jail (suspended), $1,500 fine, 1-year license suspension, ignition interlock device",
+        "plea_bargain_offered": "Negligent driving in first degree, $750 fine, 90-day license restriction"
+    },
+    "trial_strategy_notes": {
+        "prosecution": "Emphasize clear evidence of impairment and dangerous driving. Focus on public safety concerns.",
+        "defense": "Challenge technical aspects of testing and present alternative explanation for driving behavior. Emphasize defendant's clean record and cooperation."
+    }
+}

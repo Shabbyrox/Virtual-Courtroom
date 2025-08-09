@@ -1,0 +1,140 @@
+{
+    "case_title": "State vs. Marcus Thompson",
+    "case_number": "CR-2024-002",
+    "case_type": "Burglary in the First Degree",
+    "jurisdiction": "Superior Court of Washington, King County",
+    "date_filed": "2024-01-15",
+    "charges": [
+        {
+            "charge": "Burglary in the First Degree",
+            "statute": "RCW 9A.52.020",
+            "description": "Unlawfully entering a dwelling with intent to commit a crime"
+        }
+    ],
+    "parties": {
+        "defendant": {
+            "name": "Marcus Thompson", 
+            "age": 28,
+            "occupation": "Unemployed",
+            "prior_record": "Two misdemeanor theft convictions",
+            "address": "1425 Pine Street, Seattle, WA"
+        },
+        "prosecution": {
+            "attorney": "District Attorney Sarah Mitchell",
+            "office": "King County Prosecutor's Office"
+        },
+        "defense": {
+            "attorney": "Public Defender Michael Chen",
+            "office": "King County Public Defender"
+        }
+    },
+    "case_summary": "On December 10, 2023, at approximately 2:30 AM, defendant Marcus Thompson allegedly broke into the residence of elderly couple Harold and Margaret Wells at 5678 Maple Avenue. The defendants allegedly entered through a broken basement window and stole jewelry valued at $12,000, electronics worth $3,500, and $800 in cash. The homeowners were asleep upstairs during the incident.",
+    "evidence": {
+        "physical_evidence": [
+            "Fingerprints found on basement window frame matching defendant",
+            "Security camera footage showing defendant approaching the house",
+            "Stolen jewelry found in defendant's apartment during search",
+            "Glass fragments on defendant's clothing matching basement window"
+        ],
+        "witness_testimony": [
+            "Neighbor saw defendant walking away from house around 3:00 AM",
+            "Pawn shop owner identified defendant as person who attempted to sell stolen jewelry",
+            "Police officer testimony about arrest and search warrant execution"
+        ],
+        "documents": [
+            "Search warrant for defendant's apartment",
+            "Police report of initial investigation",
+            "Insurance appraisal of stolen items",
+            "Defendant's statement to police (claimed he was at home sleeping)"
+        ]
+    },
+    "timeline": [
+        {
+            "date": "2023-12-10",
+            "time": "02:30 AM",
+            "event": "Alleged break-in occurs at 5678 Maple Avenue"
+        },
+        {
+            "date": "2023-12-10", 
+            "time": "07:45 AM",
+            "event": "Victims discover burglary and call police"
+        },
+        {
+            "date": "2023-12-12",
+            "time": "04:00 PM", 
+            "event": "Police identify defendant through fingerprint match"
+        },
+        {
+            "date": "2023-12-13",
+            "time": "08:30 AM",
+            "event": "Search warrant executed at defendant's apartment, stolen items recovered"
+        },
+        {
+            "date": "2023-12-13",
+            "time": "02:15 PM",
+            "event": "Defendant arrested and charged"
+        }
+    ],
+    "prosecution_arguments": [
+        "Physical evidence (fingerprints, DNA) conclusively links defendant to crime scene",
+        "Stolen property found in defendant's possession proves guilt",
+        "Security footage places defendant at scene during time of burglary", 
+        "Pattern of behavior consistent with premeditated burglary"
+    ],
+    "defense_arguments": [
+        "Fingerprints could have been left at another time - defendant claims he was looking for work in neighborhood days earlier",
+        "No direct evidence defendant was inside the house during burglary",
+        "Alternative suspects not properly investigated by police",
+        "Chain of custody issues with physical evidence"
+    ],
+    "witnesses": {
+        "prosecution_witnesses": [
+            {
+                "name": "Harold Wells",
+                "role": "Victim",
+                "testimony": "Will testify about discovering the burglary and identifying missing items"
+            },
+            {
+                "name": "Margaret Wells", 
+                "role": "Victim",
+                "testimony": "Will corroborate husband's testimony about missing jewelry and sentimental value"
+            },
+            {
+                "name": "Officer Jennifer Rodriguez",
+                "role": "Investigating Officer",
+                "testimony": "Will testify about crime scene investigation and evidence collection"
+            },
+            {
+                "name": "Robert Kim",
+                "role": "Neighbor", 
+                "testimony": "Saw defendant walking away from victims' house around 3:00 AM"
+            }
+        ],
+        "defense_witnesses": [
+            {
+                "name": "Lisa Thompson",
+                "role": "Defendant's Sister",
+                "testimony": "Will provide alibi testimony that defendant was at her house that night"
+            },
+            {
+                "name": "Dr. James Morton",
+                "role": "Forensic Expert",
+                "testimony": "Will challenge the reliability of fingerprint evidence and chain of custody"
+            }
+        ]
+    },
+    "legal_issues": [
+        "Admissibility of search warrant evidence",
+        "Fourth Amendment search and seizure issues", 
+        "Reliability of eyewitness identification",
+        "Chain of custody for physical evidence"
+    ],
+    "potential_sentences": {
+        "if_convicted": "5-10 years in state prison plus restitution of $16,300",
+        "plea_bargain_offered": "3 years prison with 2 years suspended, plus restitution and community service"
+    },
+    "trial_strategy_notes": {
+        "prosecution": "Focus on overwhelming physical evidence and clear timeline. Present case as straightforward burglary with conclusive evidence.",
+        "defense": "Challenge evidence collection procedures and present alternative theory. Emphasize lack of direct evidence placing defendant inside house during burglary."
+    }
+}
